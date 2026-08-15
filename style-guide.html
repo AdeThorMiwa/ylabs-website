@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YLabs — Brand Guide</title>
+<meta name="description" content="YLabs brand guide: logo, color, typography, and UI patterns.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Megrim&family=Cantarell:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="style-guide.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><img src="assets/logo.svg" alt="YLabs" class="logo-mark"></a>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Site</a>
+      <a href="assets/logo.svg" download>Download logo</a>
+    </nav>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section class="guide-intro">
+    <p class="eyebrow">Brand guide — v1</p>
+    <h1>Two typefaces. Two colors. No decoration.</h1>
+    <p class="guide-lede">This is everything you need to build something that looks like YLabs — the logo, the palette, the type system, and the UI patterns this site is built from. When in doubt: black, white, a hard edge, and one font doing the talking.</p>
+  </section>
+
+  <section class="guide-section" id="logo">
+    <h2 class="section-label">01 — Logo</h2>
+    <div class="guide-content">
+      <p class="guide-note">The wordmark is traced directly from Megrim's own letterforms — not live text. It's one SVG, one color, and it never needs the font installed to render correctly.</p>
+
+      <div class="logo-showcase">
+        <div class="logo-panel logo-panel--light">
+          <img src="assets/logo.svg" alt="YLabs logo on white" class="logo-demo">
+        </div>
+        <div class="logo-panel logo-panel--dark">
+          <img src="assets/logo.svg" alt="YLabs logo on black" class="logo-demo logo-demo--inverted">
+        </div>
+      </div>
+
+      <div class="clearspace-block">
+        <div class="clearspace-guide">
+          <img src="assets/logo.svg" alt="YLabs logo clear space" class="logo-demo">
+        </div>
+        <p class="guide-note">Clear space: leave a margin at least as tall as the "Y" on every side. Nothing else — text, edges, other marks — should sit inside that zone.</p>
+      </div>
+
+      <div class="mark-block">
+        <div class="mark-samples">
+          <img src="assets/favicon.svg" alt="YLabs favicon, large" class="mark-demo mark-demo--lg">
+          <img src="assets/favicon.svg" alt="YLabs favicon, medium" class="mark-demo mark-demo--md">
+          <img src="assets/favicon.svg" alt="YLabs favicon, small" class="mark-demo mark-demo--sm">
+        </div>
+        <p class="guide-note">The favicon is just the "Y" — the one glyph that reads as a mark on its own at 16px. Same trace, same rules: black on white, no recoloring.</p>
+      </div>
+
+      <div class="dodont-grid">
+        <div class="dodont dodont--do">
+          <span class="dodont-tag">Do</span>
+          <div class="dodont-stage">
+            <img src="assets/logo.svg" alt="Correct logo usage" class="logo-demo logo-demo--small">
+          </div>
+          <p>Use it in pure black or pure white, at any scale, with room to breathe.</p>
+        </div>
+        <div class="dodont dodont--dont">
+          <span class="dodont-tag">Don't</span>
+          <div class="dodont-stage">
+            <img src="assets/logo.svg" alt="Stretched logo" class="logo-demo logo-demo--small logo-demo--stretched">
+          </div>
+          <p>Stretch, skew, or otherwise distort the proportions.</p>
+        </div>
+        <div class="dodont dodont--dont">
+          <span class="dodont-tag">Don't</span>
+          <div class="dodont-stage dodont-stage--crowded">
+            <img src="assets/logo.svg" alt="Crowded logo" class="logo-demo logo-demo--small">
+            <span class="dodont-crowd">crowded</span>
+          </div>
+          <p>Crop its clear space or pack other elements against it.</p>
+        </div>
+        <div class="dodont dodont--dont">
+          <span class="dodont-tag">Don't</span>
+          <div class="dodont-stage dodont-stage--lowcontrast">
+            <img src="assets/logo.svg" alt="Low contrast logo" class="logo-demo logo-demo--small">
+          </div>
+          <p>Place it on a mid-tone background where it loses contrast.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="guide-section" id="color">
+    <h2 class="section-label">02 — Color</h2>
+    <div class="guide-content">
+      <p class="guide-note">Two colors, full stop. Gray exists only to quiet down secondary text — it is never a brand color in its own right.</p>
+      <div class="swatch-grid">
+        <div class="swatch">
+          <div class="swatch-block swatch-block--black"></div>
+          <h3>Black</h3>
+          <p>#000000 — foreground, text, borders, fills.</p>
+        </div>
+        <div class="swatch">
+          <div class="swatch-block swatch-block--white"></div>
+          <h3>White</h3>
+          <p>#FFFFFF — background, and reversed text on black.</p>
+        </div>
+        <div class="swatch">
+          <div class="swatch-block swatch-block--gray"></div>
+          <h3>Gray</h3>
+          <p>#666666 — secondary and supporting text only.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="guide-section" id="type">
+    <h2 class="section-label">03 — Typography</h2>
+    <div class="guide-content">
+      <p class="guide-note">Megrim is the voice. Cantarell is the conversation. If it needs to grab attention — a headline word, a button, a label, a title — it's Megrim. If it needs to be read comfortably in a sentence, it's Cantarell.</p>
+
+      <div class="type-specimens">
+        <div class="type-specimen">
+          <span class="box-num">Primary — attention</span>
+          <p class="specimen-sample specimen-sample--display">YLabs</p>
+          <h3>Megrim</h3>
+          <p>A single-weight display face with no italic. Use it for the logo, emphasized headline words, buttons, section labels, and card titles — never for paragraphs, it's decorative by design and gets hard to read past a few words.</p>
+          <ul class="specimen-uses">
+            <li>Logo &amp; wordmark</li>
+            <li>Emphasized words in headlines</li>
+            <li>Buttons &amp; CTAs</li>
+            <li>Section labels (uppercase, tracked out)</li>
+            <li>Card &amp; module titles</li>
+          </ul>
+        </div>
+        <div class="type-specimen">
+          <span class="box-num">Secondary — body</span>
+          <p class="specimen-sample specimen-sample--sans">YLabs</p>
+          <h3 class="specimen-heading-sans">Cantarell</h3>
+          <p>A humanist sans with regular, bold, and italic. Use it for everything Megrim shouldn't touch: headline sentences, navigation, descriptions, and footer text.</p>
+          <ul class="specimen-uses">
+            <li>Headline sentence structure</li>
+            <li>Body copy &amp; descriptions</li>
+            <li>Navigation &amp; footer</li>
+            <li>Form fields &amp; UI chrome</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="type-scale">
+        <div class="type-scale-row">
+          <span class="type-scale-label">Display / Headline</span>
+          <span class="type-scale-sample" style="font-family:var(--display); font-size:44px;">Aa YLabs 01</span>
+        </div>
+        <div class="type-scale-row">
+          <span class="type-scale-label">Section label</span>
+          <span class="type-scale-sample" style="font-family:var(--display); font-size:20px; text-transform:uppercase; letter-spacing:0.06em;">What we do</span>
+        </div>
+        <div class="type-scale-row">
+          <span class="type-scale-label">Body</span>
+          <span class="type-scale-sample" style="font-family:var(--sans); font-size:16px;">We build software for public use, and for the companies who need it.</span>
+        </div>
+        <div class="type-scale-row">
+          <span class="type-scale-label">Small / meta</span>
+          <span class="type-scale-sample" style="font-family:var(--sans); font-size:13px; color:var(--gray);">© 2026 YLabs. All rights reserved.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="guide-section" id="components">
+    <h2 class="section-label">04 — Components</h2>
+    <div class="guide-content">
+      <p class="guide-note">Every surface is a box: hard corners, 1–2px black borders, no shadows except the offset-punch under primary buttons.</p>
+
+      <div class="component-row">
+        <div class="component-demo">
+          <a class="btn btn-primary" href="#">Get in touch</a>
+        </div>
+        <div class="component-meta">
+          <h3>Primary button</h3>
+          <p>Black fill, white text, Megrim. Offset box-shadow "punches in" on hover instead of lifting.</p>
+        </div>
+      </div>
+
+      <div class="component-row">
+        <div class="component-demo">
+          <a class="btn btn-ghost" href="#">See our work</a>
+        </div>
+        <div class="component-meta">
+          <h3>Ghost button</h3>
+          <p>Outline only. Inverts to solid black on hover. Used for secondary actions.</p>
+        </div>
+      </div>
+
+      <div class="component-row">
+        <div class="component-demo">
+          <span class="section-label component-label-demo">Section label</span>
+        </div>
+        <div class="component-meta">
+          <h3>Section label</h3>
+          <p>Megrim, uppercase, tracked out, bottom border. Marks the start of a new section — always paired with a two-digit index.</p>
+        </div>
+      </div>
+
+      <div class="component-row">
+        <div class="component-demo">
+          <div class="box-card component-card-demo">
+            <span class="box-num">01</span>
+            <h3>Card title</h3>
+            <p>Body copy sits in Cantarell, gray, capped around 34 characters wide.</p>
+          </div>
+        </div>
+        <div class="component-meta">
+          <h3>Box card</h3>
+          <p>The base content unit. Bordered, numbered, title in Megrim, body in Cantarell. Grids of these never use rounded corners or shadows.</p>
+        </div>
+      </div>
+
+      <div class="component-row">
+        <div class="component-demo">
+          <div class="border-demo">
+            <div class="border-demo-line border-demo-line--thin">Thin — 1px</div>
+            <div class="border-demo-line border-demo-line--thick">Thick — 2px</div>
+          </div>
+        </div>
+        <div class="component-meta">
+          <h3>Borders</h3>
+          <p>Thin 1px lines divide items inside a group (nav links, box-card grid). Thick 2px lines close off whole sections.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="guide-section" id="motion">
+    <h2 class="section-label">05 — Signature motif</h2>
+    <div class="guide-content">
+      <p class="guide-note">The 3×3 dot grid from the homepage hero is the one piece of "brand graphic" YLabs has. A single cell drifts to a random neighbor every couple of seconds — never a straight sweep, never metronomic — and pauses the moment you hover it so any cell can be triggered by hand.</p>
+      <div class="motif-demo hero-graphic" aria-hidden="true">
+        <div class="grid-box"></div>
+        <div class="grid-box"></div>
+        <div class="grid-box"></div>
+        <div class="grid-box"></div>
+        <div class="grid-box filled"></div>
+        <div class="grid-box"></div>
+        <div class="grid-box"></div>
+        <div class="grid-box"></div>
+        <div class="grid-box"></div>
+      </div>
+      <ul class="specimen-uses">
+        <li>Reuse it as hero or section imagery — never as decoration inside body copy</li>
+        <li>Keep the timing random and unhurried; a fast or linear sweep reads as a loading bar, not a brand mark</li>
+        <li>Always black cells on a white grid — no color, no gradients</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="guide-section guide-section--last" id="spacing">
+    <h2 class="section-label">06 — Layout &amp; spacing</h2>
+    <div class="guide-content">
+      <ul class="spacing-list">
+        <li><strong>Container:</strong> max-width 1400px, centered, 32px side padding (20px under 640px)</li>
+        <li><strong>Corners:</strong> always square — no border-radius anywhere</li>
+        <li><strong>Section rhythm:</strong> vertical padding scales with weight, from 20px (header/footer) to 88px (CTA band)</li>
+        <li><strong>Grids:</strong> box-cards divide with a shared 1px border and no gutter — the border is the gutter</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a href="index.html" class="logo"><img src="assets/logo.svg" alt="YLabs" class="logo-mark"></a>
+    <p class="copyright">© 2026 YLabs. All rights reserved.</p>
+    <div class="social-links">
+      <a href="index.html">Site</a>
+      <a href="https://github.com/YLabs-Studio" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
